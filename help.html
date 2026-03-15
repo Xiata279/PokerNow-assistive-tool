@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>LuânEm — Trợ giúp</title>
+    <link rel="stylesheet" href="help.css">
+</head>
+<body>
+    <div id="textContainer">
+        <div id="helpHeader">
+            <span id="helpLogo">&#9824; LuânEm</span>
+            <h1>Trang Trợ Giúp</h1>
+        </div>
+
+        <div class="donate-banner">
+            &#10084; Nếu bạn thấy tiện ích này hữu ích, hãy cân nhắc
+            <a href="https://ethanlebowitz.github.io/Donate/" target="_blank">quyên góp</a> để hỗ trợ dự án!
+        </div>
+
+        <div class="card">
+            <h3>&#128202; Định nghĩa thống kê:</h3>
+            <ul>
+                <li><span class="stat-tag">H</span> <b>(Số ván)</b>: Số ván đã ghi lại cho người chơi (độ mẫu).</li>
+                <li><span class="stat-tag">VPIP</span> <b>(Tự nguyện đặt cược)</b>: % ván mà người chơi đã cược, tăng cược hoặc gọi trước flop (không tính blind vì blind không tự nguyện).</li>
+                <li><span class="stat-tag">PFR</span> <b>(Tăng trước flop)</b>: % ván mà người chơi đã tăng cược trước flop.</li>
+                <li><span class="stat-tag">AF</span> <b>(Hệ số hung hăng)</b>: Thống kê sau flop, tính bằng (Cược + Tăng) / Gọi.</li>
+                <li><span class="stat-tag">CB</span> <b>(Cược tiếp nối)</b>: % ván người chơi cược tiếp nối trên flop khi là người tương cược trước flop.</li>
+                <li><span class="stat-tag">2B</span> <b>(Cược thứ hai)</b>: % ván người chơi cược lần hai trên turn sau khi đã cược tiếp nối.</li>
+                <li><span class="stat-tag">3Ba</span> <b>(Cược thứ ba)</b>: % ván người chơi cược lần ba trên river sau khi đã cược lần hai.</li>
+                <li><span class="stat-tag">3B</span> <b>(3-bet)</b>: % ván người chơi thực hiện 3-bet trước flop khi có cơ hội.</li>
+                <li><span class="stat-tag">4B</span> <b>(4-bet)</b>: % ván người chơi thực hiện 4-bet trước flop khi có cơ hội.</li>
+                <li><span class="stat-tag">FC</span> <b>(Bỏ khi gặp c-bet)</b>: % ván người chơi bỏ khi gặp cược tiếp nối.</li>
+                <li><span class="stat-tag">F2B</span> <b>(Bỏ khi gặp cược thứ hai)</b>: % ván người chơi bỏ khi gặp cược lần hai trên turn.</li>
+                <li><span class="stat-tag">F3Ba</span> <b>(Bỏ khi gặp cược thứ ba)</b>: % ván người chơi bỏ khi gặp cược lần ba trên river.</li>
+                <li><span class="stat-tag">F3</span> <b>(Bỏ khi gặp 3-bet)</b>: % ván người chơi bỏ khi gặp 3-bet trước flop.</li>
+                <li><span class="stat-tag">WTSD</span> <b>(Đi đến showdown)</b>: % ván người chơi đi đến showdown sau khi đã thấy flop.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>&#128161; Cách dùng nhãn thống kê:</h3>
+            <p>
+                Nhấp vào ô thống kê trong cửa sổ popup để bật/tắt nhãn. Ví dụ: nhấp <code>[VPIP]</code> sẽ đổi thành <code>[L:VPIP]</code> và hiển thị <em>"/VPIP: 12.3/"</em> thay vì <em>"/ 12.3 /"</em> trên overlay.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>&#127922; Phân loại thống kê:</h3>
+            <p>Thống kê của mỗi người chơi được chia thành ba loại bàn:</p>
+            <ul>
+                <li><span class="badge">2 người</span> — Đầu đầu (Heads Up)</li>
+                <li><span class="badge">3–6 người</span> — Bàn ngắn (Short Handed)</li>
+                <li><span class="badge">7+ người</span> — Bàn đầy (Full Ring)</li>
+            </ul>
+            <p>Ví dụ: nếu đang chơi bàn ngắn, chỉ thống kê từ các ván bàn ngắn khác sẽ được hiển thị.</p>
+        </div>
+
+        <div class="card">
+            <h3>&#128203; Lịch sử ván bài:</h3>
+            <p>
+                Lịch sử ván bài được thu thập mặc định và có thể xem từ tab <b>Dữ liệu</b>. Do giới hạn lưu trữ của Chrome, lịch sử bị giới hạn ở <b>2.000 ván</b>. Khi đầy, bạn sẽ nhận được thông báo và việc ghi sẽ dừng lại cho đến khi xóa lịch sử. Việc ghi lịch sử có thể bật/tắt từ tab Dữ liệu.
+            </p>
+            <p class="note">&#9432; Lịch sử đầy không ảnh hưởng đến việc thu thập thống kê. Thống kê vẫn được ghi dù lịch sử đã đầy.</p>
+        </div>
+
+        <div class="card">
+            <h3>&#128231; Liên hệ:</h3>
+            <p>Gửi câu hỏi, báo lỗi hoặc lời động viên tới <a href="mailto:duckunreal@gmail.com">duckunreal@gmail.com</a>.</p>
+        </div>
+    </div>
+</body>
+</html>

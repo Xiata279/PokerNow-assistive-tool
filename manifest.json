@@ -1,0 +1,29 @@
+{
+	"manifest_version": 3,
+	"name": "LuânEm",
+	"version": "1.0",
+	"permissions": ["storage"],
+	"background": {
+	  "service_worker": "serviceWorker.js"
+	},
+	
+	"icons": { "16": "images/icon16.png",
+           "48": "images/icon48.png",
+          "128": "images/icon128.png" },
+
+	"content_scripts": [
+		{
+			"matches": ["https://www.pokernow.com/games/*"],
+			"js": ["thirdParty/jquery.min.js", "content.js"]
+		}
+	],
+	"action": {
+		"default_popup": "popup.html"
+	},
+	"web_accessible_resources": [
+		{
+		  "resources": [ "donatePopup.html" ],
+		  "matches": [ "https://www.pokernow.com/*" ]
+		}
+	  ]
+}
