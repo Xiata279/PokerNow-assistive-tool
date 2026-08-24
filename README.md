@@ -30,6 +30,6 @@ Do phiên bản này mình chia sẻ dưới dạng mã nguồn (Source code), n
    * Mấy nút phục hồi, xóa thống kê, sao chép backup,... thì dịch tiếng Việt hết rồi, anh em nhìn là hiểu chức năng liền.
 
 ## 🤝 Giao lưu & Đóng góp
-Nếu thấy công cụ này bén quá và giúp anh em tăng win rate, bào được nhiều tiền của fish, đừng quên ghé qua [Github của tôi](https://github.com/Xiata279) để nhấn sao (Star), xem thêm thông tin và ủng hộ nếu có thể nha. 
+Nếu thấy công cụ này bén quá và giúp anh em tăng win rate, bào được nhiều tiền của fish, đừng quên ghé qua [Github của tôi](https://github.com/luanem2709) để nhấn sao (Star), xem thêm thông tin và ủng hộ nếu có thể nha. 
 
 Chúc anh em Good Luck, toàn gặp hit & bóp chít đối thủ! 🏆
